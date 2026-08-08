@@ -1,0 +1,12 @@
+# Dữ liệu thô — tải lại từ UCI Online Retail
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Hệ điều hành
+Thumbs.db
+.DS_Store
